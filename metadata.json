@@ -1,0 +1,7 @@
+{
+  "name": "Er Tristorosco",
+  "description": "Juego interactivo de Er Tristorosco al estilo Pasapalabra con modos individual y duelo, voz del presentador, roscos temáticos y generador con IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
